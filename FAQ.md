@@ -55,3 +55,7 @@ Everything else is just summarized to:
 
 
 ***
+
+# Video is playing in browser but not on my Samsung/LG/[...] TV, what should I do ?
+
+Unfortunately, there's not much things we can do, the video is sent "RAW" to the TV and the TV is using its own ffmpeg version to transcode it. The wrapper is never called by your TV (because the transcoding is not occuring on the NAS) and then can't make it work.
